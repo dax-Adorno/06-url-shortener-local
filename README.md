@@ -1,0 +1,15 @@
+<pre class="overflow-visible! px-0!" data-start="4651" data-end="5204"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><div class="cm-content q9tKkq_readonly"><span>Day 06 - Local URL Shortener</span><br/><br/><span>Python CLI application that shortens URLs locally, stores them in SQLite, and allows users to retrieve and list saved links.</span><br/><br/><span>## Features</span><br/><br/><span>- Shortens long URLs into short local codes</span><br/><span>- Stores data in SQLite</span><br/><span>- Retrieves the original URL from a short code</span><br/><span>- Lists all saved links</span><br/><span>- Input validation</span><br/><span>- Persistent local storage</span><br/><br/><span>## Technologies</span><br/><br/><span>- Python 3</span><br/><span>- SQLite</span><br/><br/><span>## Project Structure</span><br/><br/><span>```bash</span><br/><span>06-url-shortener-local/</span><br/><span>├─ assets/</span><br/><span>│  └─ demo.gif</span><br/><span>├─ src/</span><br/><span>│  └─ main.py</span><br/><span>├─ README.md</span><br/><span>├─ requirements.txt</span><br/><span>└─ .gitignore</span></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
+
+## How to Run
+
+<pre class="overflow-visible! px-0!" data-start="5221" data-end="5251"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><div class="cm-content q9tKkq_readonly"><span>python src/main.py</span></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
+
+## Demo
+
+![Project Demo](assets/demo.gif)
+
+## More Projects
+
+Visit my portfolio:
+
+[https://dax-adorno.github.io/](https://dax-adorno.github.io/)
